@@ -17,4 +17,6 @@
 
 ## Arte ##
 Todos los sprites utilizados son de la asset store y gratuitos, principalmente de Sunny Land 
-![Imagen1](C:\Users\mgl15\Pictures\Saved Pictures)
+
+![Imagen1](https://assetstorev1-prd-cdn.unity3d.com/key-image/8aae5c5e-ffd0-45ba-93b6-929b360bb1a7.webp)
+
