@@ -40,6 +40,7 @@ _Tileset para la formación de un nivel_
 
 ***
 
-
+## Historia ##
+El protagonista de nuestra historia es una ardilla mutante llamada **Squero**, esta tiene una vida bastante tranquila pero de un día para otro le cae un meteorito y obtiene ciertos poderes entre los que se encuentran poder controlar la gravedad de todo lo que toca. Pese a que el único propósito de Squero es hacer amigos los demás animales lo toman como una amenaza y le atacaran si le ven.
 
 
